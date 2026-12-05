@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 	<head>
 		<meta charset="utf-8">
@@ -19,7 +19,7 @@
 				<button class="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
 			</nav>
 		</header>
-        
+
 		<main>
 			<section class="home-section" id="home" aria-labelledby="intro-heading">
 				<h1 id="intro-heading">Logan Strozewski</h1>
@@ -32,40 +32,42 @@
 			</section>
 
 			<section id="projects" aria-labelledby="projects-heading">
-				<h2 id="projects-heading">Projects & Experience</h2>
+				<h2 id="projects-heading">Projects &amp; Experience</h2>
 				<p>
 					My professional experience has given me opportunities to work with software development,
 					IT systems, troubleshooting, and real-world technical solutions.
 				</p>
 
+				<div class="project-list">
+					<article class="project-preview">
+						<a href="communications-tool-project.html" aria-labelledby="communications-preview-title">
+							<p class="project-label">Internship project · May–August 2026</p>
+							<h3 id="communications-preview-title">Building a Full-Stack Communications Tool</h3>
+							<p>Ford Motor Company · Full Stack Software Engineering Intern</p>
+							<p>
+								Designed and developed a web application feature with frontend components,
+								backend APIs, and database integrations.
+							</p>
+							<span class="project-link">Read the project</span>
+						</a>
+					</article>
+
+					<article class="project-preview">
+						<a href="maintenance-request-project.html" aria-labelledby="maintenance-preview-title">
+							<p class="project-label">Internship project · May–August 2025</p>
+							<h3 id="maintenance-preview-title">Creating a Maintenance Request Workflow</h3>
+							<p>Ford Motor Company · Plant IT Intern</p>
+							<p>
+								Built a digital ticket workflow to help IT and maintenance teams create and
+								update work requests.
+							</p>
+							<span class="project-link">Read the project</span>
+						</a>
+					</article>
+				</div>
+
+				<h3 class="experience-heading">Other Experience</h3>
 				<div class="experience-grid">
-					<article>
-						<h3>Full Stack Software Engineering Intern - Ford Motor Company</h3>
-						<p>May 2026 - August 2026</p>
-						<p>
-							Designed and developed a full-stack web application feature based on customer
-							requirements. Built frontend components, backend APIs, and database integrations
-							to support dynamic user-facing functionality.
-						</p>
-						<p>
-							Worked with customers and engineers in an Agile environment while testing,
-							debugging, documenting, and developing production code.
-						</p>
-					</article>
-
-					<article>
-						<h3>Plant IT Intern - Ford Motor Company</h3>
-						<p>May 2025 - August 2025</p>
-						<p>
-							Developed automated solutions to streamline daily IT operations while supporting
-							networking, device management, and system troubleshooting in a manufacturing
-							environment.
-						</p>
-						<p>
-							Collaborated across teams to deploy IT solutions throughout manufacturing environments.
-						</p>
-					</article>
-
 					<article>
 						<h3>IT Student Employee - Michigan State University Athletics</h3>
 						<p>January 2025 - Present</p>
@@ -89,6 +91,11 @@
 
 		<footer>
 			<p>© 2026 Logan Strozewski.</p>
+			<p class="ai-disclosure">
+				AI disclosure: GitHub Copilot in VS Code assisted with portions of this site's css styling and html structure
+				(<a href="https://github.com/features/copilot">GitHub Copilot</a>). Project details and images
+				come from my experience and internship materials.
+			</p>
 		</footer>
 		<script src="https://unpkg.com/scrollreveal@4.0.9/dist/scrollreveal.min.js" defer></script>
 		<script src="interactivity.js" defer></script>

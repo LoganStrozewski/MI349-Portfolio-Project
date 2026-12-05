@@ -15,12 +15,13 @@ and color styling throughout the css file
 	--color-paper: #f4f1de;
 	--color-page: #f4f1de;
 	--color-primary: #264653;
-	--color-secondary: #2a9d8f;
+	--color-secondary: #187568;
 	--color-accent: #e9c46a;
 	--color-coral: #e76f51;
 	--color-muted: #52717a;
 	--color-border: #d9dfd9;
 	--color-surface: #ffffff;
+	--color-glow: rgb(42 157 143 / 45%);
 }
 
 :root[data-theme="dark"] {
@@ -35,6 +36,7 @@ and color styling throughout the css file
 	--color-muted: #b4c5c5;
 	--color-border: #35494f;
 	--color-surface: #213238;
+	--color-glow: rgb(89 184 169 / 55%);
 }
 
 :root[data-theme="dark"] h2 {
@@ -131,7 +133,7 @@ nav a:hover {
 }
 
 .theme-toggle:focus-visible {
-	outline: 0.2rem solid var(--color-accent);
+	outline: 0.2rem solid var(--color-secondary);
 	outline-offset: 0.2rem;
 }
 
@@ -227,7 +229,7 @@ a {
 }
 
 a:focus-visible {
-	outline: 0.2rem solid var(--color-accent);
+	outline: 0.2rem solid var(--color-secondary);
 	outline-offset: 0.2rem;
 }
 
@@ -251,6 +253,15 @@ footer p {
 	font-size: 0.9rem;
 }
 
+.ai-disclosure {
+	max-width: 48rem;
+	margin-top: 0.5rem;
+}
+
+.ai-disclosure a {
+	color: var(--color-paper);
+}
+
 ::selection {
 	background: var(--color-coral);
 	color: var(--color-ink);
@@ -266,6 +277,225 @@ footer p {
 	margin-top: 0;
 }
 
+.experience-heading {
+	margin-top: 2rem;
+}
+
+.project-list {
+	display: grid;
+	gap: 1.5rem;
+}
+
+.project-preview {
+	margin-top: 0;
+	padding: 0;
+	overflow: hidden;
+	border: 1px solid var(--color-border);
+	border-left: 0.3rem solid var(--color-secondary);
+	border-radius: 0.8rem;
+	background: var(--color-surface);
+	box-shadow: 0 0.5rem 1.5rem rgb(38 70 83 / 6%);
+	transition: transform 300ms ease, box-shadow 300ms ease;
+}
+
+.project-preview:hover,
+.project-preview:focus-within {
+	transform: translateY(-0.5rem);
+	box-shadow: 0 0.8rem 1.8rem rgb(38 70 83 / 12%), 0 0 24px var(--color-glow);
+}
+
+.project-preview a {
+	display: block;
+	padding: 1.5rem;
+	color: var(--color-ink);
+	text-decoration: none;
+}
+
+.project-preview a:focus-visible {
+	outline-offset: -0.3rem;
+}
+
+.project-preview h3 {
+	margin-bottom: 0.5rem;
+}
+
+.project-preview .project-label,
+.project-header .project-label {
+	margin-bottom: 0.5rem;
+	color: var(--color-secondary);
+	font-size: 0.85rem;
+	font-weight: 700;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+}
+
+.project-preview p {
+	width: 100%;
+}
+
+.project-preview p:last-of-type {
+	margin-bottom: 0;
+}
+
+.project-link {
+	display: inline-block;
+	margin-top: 1rem;
+	color: var(--color-secondary);
+	font-weight: 700;
+	text-decoration: underline;
+	text-underline-offset: 0.2em;
+}
+
+.project-page {
+	max-width: 90rem;
+}
+
+.project-detail {
+	margin-top: 1rem;
+	padding: 1.5rem;
+	border: 1px solid var(--color-border);
+	border-left: 0.3rem solid var(--color-secondary);
+	border-radius: 0.8rem;
+	background: var(--color-surface);
+	box-shadow: 0 0.5rem 1.5rem rgb(38 70 83 / 6%);
+}
+
+.project-header {
+	margin-bottom: 1.5rem;
+	background: transparent;
+	color: var(--color-ink);
+}
+
+.project-header > p:last-child {
+	color: var(--color-muted);
+	font-weight: 700;
+}
+
+.project-grid {
+	display: grid;
+	gap: 1rem;
+}
+
+.project-grid section {
+	margin: 0;
+	padding: 1rem;
+	border: 1px solid var(--color-border);
+	border-radius: 0.6rem;
+	background: var(--color-page);
+	box-shadow: none;
+}
+
+.project-grid h2 {
+	font-size: 1.35rem;
+}
+
+.project-grid p,
+.project-grid ul {
+	width: 100%;
+	margin-bottom: 0;
+}
+
+.project-grid ul {
+	padding-left: 1.25rem;
+}
+
+.project-grid li + li {
+	margin-top: 0.4rem;
+}
+
+.process-figure {
+	margin: 1.5rem 0;
+	padding: 1rem;
+	border-radius: 0.6rem;
+	background: var(--color-primary);
+	color: var(--color-paper);
+}
+
+.process-heading {
+	margin-bottom: 1rem;
+	color: var(--color-paper);
+	font-size: 1.35rem;
+}
+
+.process-steps {
+	display: grid;
+	gap: 0.75rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.process-steps li {
+	padding: 1rem;
+	border: 1px solid rgb(244 241 222 / 25%);
+	border-radius: 0.5rem;
+	background: var(--color-surface);
+	color: var(--color-ink);
+}
+
+.step-number {
+	display: inline-block;
+	margin-bottom: 0.5rem;
+	color: var(--color-secondary);
+	font-size: 0.85rem;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+}
+
+.process-steps h3 {
+	color: var(--color-ink);
+}
+
+.process-steps p {
+	width: 100%;
+	margin: 0;
+	font-size: 0.9rem;
+}
+
+.process-figure figcaption {
+	margin-top: 0.75rem;
+	font-size: 0.85rem;
+}
+
+.project-image {
+	margin: 1.5rem 0;
+	padding: 0.75rem;
+	border: 1px solid var(--color-border);
+	border-radius: 0.6rem;
+	background: var(--color-page);
+}
+
+.project-image img {
+	display: block;
+	width: 100%;
+	height: auto;
+	border: 1px solid var(--color-border);
+	border-radius: 0.35rem;
+}
+
+.project-image-portrait img {
+	max-width: 32rem;
+	margin: 0 auto;
+}
+
+.project-image figcaption {
+	margin-top: 0.75rem;
+	color: var(--color-muted);
+	font-size: 0.9rem;
+}
+
+.project-note {
+	width: 100%;
+	margin: 1rem 0 0;
+	color: var(--color-muted);
+	font-size: 0.85rem;
+}
+
+.back-link {
+	width: 100%;
+	margin: 0.5rem 0;
+}
+
 @media (min-width: 640px) {
 	html {
 		font-size: 14px;
@@ -273,6 +503,15 @@ footer p {
 
 	.experience-grid {
 		grid-template-columns: 1fr 1fr;
+	}
+
+	.project-list {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.project-grid,
+	.process-steps {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
 	}
 }
 
@@ -284,6 +523,10 @@ footer p {
 	.experience-grid {
 		grid-template-columns: 1fr 1fr 1fr;
 	}
+
+	.process-steps {
+		grid-template-columns: repeat(5, minmax(0, 1fr));
+	}
 }
 
 @media (min-width: 1200px) {
@@ -293,5 +536,20 @@ footer p {
 
 	section {
 		padding: 4rem;
+	}
+
+	.project-detail {
+		padding: 2rem;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.project-preview {
+		transition: none;
+	}
+
+	.project-preview:hover,
+	.project-preview:focus-within {
+		transform: none;
 	}
 }

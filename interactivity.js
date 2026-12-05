@@ -13,7 +13,7 @@ function setupThemeToggle() {
 }
 
 function setupScrollReveal() {
-	window.ScrollReveal().reveal("#home h1, #home p, #home img, #about, #projects, #contact, .experience-grid article", {
+	window.ScrollReveal().reveal("#home h1, #home p, #home img, #about, #projects, #contact, .experience-grid article, .project-preview, .project-detail", {
 		distance: "18px",
 		duration: 600,
 		interval: 150,
