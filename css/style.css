@@ -1,13 +1,24 @@
 /*
-Use coolors.co to generate a new color theme for the website styling. 
-Make sure the colors are consistent across the page. 
-Replace every instance of the old color palette. 
-Modify only the style.css file.
+AI USAGE DISCLAIMER
 
+PROMPT: Use coolors.co to generate a new color theme for the website styling. 
+		Make sure the colors are consistent across the page. 
+		Replace every instance of the old color palette. 
+		Modify only the style.css file.
+	
 Modified code includes color variables in the root 
 and color styling throughout the css file
 */
 
+
+/*
+AI USAGE DISCLAIMER
+
+PROMPT: Add a dark mode theme for the website. Keeps its palette 
+		similar to that of the existing color scheme.
+	
+Modified code includes dark theme variables and  css classes that contain these vars
+*/
 
 :root {
 	color-scheme: light;
@@ -125,6 +136,11 @@ nav a:hover {
 	font: inherit;
 	font-size: 0.85rem;
 	cursor: pointer;
+}
+
+.theme-toggle[aria-pressed="true"] {
+	background: var(--color-secondary);
+	color: var(--color-primary);
 }
 
 .theme-toggle:hover {
@@ -251,15 +267,6 @@ footer {
 footer p {
 	margin: 0 auto;
 	font-size: 0.9rem;
-}
-
-.ai-disclosure {
-	max-width: 48rem;
-	margin-top: 0.5rem;
-}
-
-.ai-disclosure a {
-	color: var(--color-paper);
 }
 
 ::selection {
@@ -407,13 +414,13 @@ footer p {
 	margin: 1.5rem 0;
 	padding: 1rem;
 	border-radius: 0.6rem;
-	background: var(--color-primary);
-	color: var(--color-paper);
+	background: var(--color-page);
+	color: var(--color-ink);
 }
 
 .process-heading {
 	margin-bottom: 1rem;
-	color: var(--color-paper);
+	color: var(--color-primary);
 	font-size: 1.35rem;
 }
 
@@ -431,15 +438,6 @@ footer p {
 	border-radius: 0.5rem;
 	background: var(--color-surface);
 	color: var(--color-ink);
-}
-
-.step-number {
-	display: inline-block;
-	margin-bottom: 0.5rem;
-	color: var(--color-secondary);
-	font-size: 0.85rem;
-	font-weight: 700;
-	letter-spacing: 0.08em;
 }
 
 .process-steps h3 {

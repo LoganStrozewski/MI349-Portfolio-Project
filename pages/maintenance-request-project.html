@@ -5,23 +5,24 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<meta name="description" content="A project overview of Logan Strozewski's Plant IT internship work building a maintenance request workflow.">
 		<title>Maintenance Request Project | Logan Strozewski</title>
-		<link rel="stylesheet" href="style.css">
+		<link rel="stylesheet" href="../css/style.css">
 	</head>
 	<body>
 		<header>
 			<nav aria-label="Main navigation">
-				<a class="nav-brand" href="index.html#home">Logan Strozewski</a>
+				<a class="nav-brand" href="../index.html#home">Logan Strozewski</a>
 				<ul>
-					<li><a href="index.html#about">About</a></li>
-					<li><a href="index.html#projects">Projects</a></li>
-					<li><a href="index.html#contact">Contact</a></li>
+					<li><a href="../index.html#about">About</a></li>
+					<li><a href="../index.html#projects">Projects</a></li>
+					<li><a href="../index.html#contact">Contact</a></li>
 				</ul>
+				<!-- GitHub Copilot in VS Code assisted with the theme toggle styling. -->
 				<button class="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
 			</nav>
 		</header>
 
 		<main class="project-page">
-			<p class="back-link"><a href="index.html#projects">Back to projects</a></p>
+			<p class="back-link"><a href="../index.html#projects">Back to projects</a></p>
 			<article class="project-detail" aria-labelledby="maintenance-project-title">
 				<header class="project-header">
 					<p class="project-label">Internship project · May–August 2025</p>
@@ -52,22 +53,18 @@
 					<h2 class="process-heading">How the workflow works</h2>
 					<ol class="process-steps">
 						<li>
-							<span class="step-number">01</span>
 							<h3>Submit</h3>
 							<p>IT enters a request through a Power Apps form.</p>
 						</li>
 						<li>
-							<span class="step-number">02</span>
 							<h3>Record</h3>
 							<p>The ticket is saved to a shared SharePoint list.</p>
 						</li>
 						<li>
-							<span class="step-number">03</span>
 							<h3>Notify</h3>
 							<p>Power Automate emails the team when a ticket is created.</p>
 						</li>
 						<li>
-							<span class="step-number">04</span>
 							<h3>Update</h3>
 							<p>Maintenance staff can update the request as work progresses.</p>
 						</li>
@@ -79,7 +76,7 @@
 
 				<figure class="project-image project-image-portrait">
 					<img
-						src="images/maintenance-request-form.png"
+						src="../images/maintenance-request-form.png"
 						alt="Blank maintenance request form with fields for a creator, request date, category, work description, priority, and attachments."
 						loading="lazy"
 						width="507"
@@ -118,13 +115,8 @@
 
 		<footer>
 			<p>© 2026 Logan Strozewski.</p>
-			<p class="ai-disclosure">
-				AI disclosure: GitHub Copilot in VS Code assisted with portions of this site's css styling and html structure
-				(<a href="https://github.com/features/copilot">GitHub Copilot</a>). Project details and images
-				come from my experience and internship materials.
-			</p>
 		</footer>
 		<script src="https://unpkg.com/scrollreveal@4.0.9/dist/scrollreveal.min.js" defer></script>
-		<script src="interactivity.js" defer></script>
+		<script src="../js/interactivity.js" defer></script>
 	</body>
 </html>
